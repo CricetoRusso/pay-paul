@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>pay paul</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="pp-page">
+  <header class="pp-header">
+    <div class="pp-logo">
+      <span class="pp-logo-p1">P</span><span class="pp-logo-p2">P</span>
+      <span class="pp-logo-text">Pay Paul</span>
+    </div>
+  </header>
+
+  <main class="pp-main">
+    <!-- SCREEN 1 -->
+    <section class="pp-screen" id="screen-1">
+      <div class="pp-card pp-center">
+        <h1>Send money to Paul</h1>
+        <p class="pp-subtitle">Proceed to continue.</p>
+        <button class="pp-primary-btn" id="startBtn">Start</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 2 -->
+    <section class="pp-screen" id="screen-2">
+      <div class="pp-card">
+        <h1>Select your card</h1>
+
+        <div class="pp-section-label">Payment method</div>
+        <div class="pp-cards" id="cards">
+          <button class="pp-card-item card-1" data-name="Visa Classic">
+            <div class="pp-card-brand">VISA</div>
+            <div class="pp-card-number">•••• 1234</div>
+          </button>
+          <button class="pp-card-item card-2" data-name="Mastercard Gold">
+            <div class="pp-card-brand">Mastercard</div>
+            <div class="pp-card-number">•••• 5678</div>
+          </button>
+          <button class="pp-card-item card-3" data-name="Blue Credit">
+            <div class="pp-card-brand">Blue</div>
+            <div class="pp-card-number">•••• 9012</div>
+          </button>
+        </div>
+
+        <div class="pp-actions">
+          <button class="pp-secondary-btn" data-back="1">Back</button>
+          <button class="pp-primary-btn" id="toAmountBtn">Continue</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3 -->
+    <section class="pp-screen" id="screen-3">
+      <div class="pp-card pp-center">
+        <h1>Amount</h1>
+
+        <div class="pp-section-label">How much do you want to send?</div>
+        <div class="pp-amount-row">
+          <span class="pp-currency">€</span>
+          <input type="number" id="amount" min="0" step="1" placeholder="0.00" />
+        </div>
+
+        <div class="pp-actions">
+          <button class="pp-secondary-btn" data-back="2">Back</button>
+          <button class="pp-primary-btn" id="payBtn">Continue</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4 -->
+    <section class="pp-screen" id="screen-4">
+      <div class="pp-card pp-center">
+        <h1>Transaction completed</h1>
+
+        <p class="pp-subtitle" id="summaryText"></p>
+
+        <img
+          src="https://i.postimg.cc/hGJ6zts7/pngtree-man-in-shirt-smiles-and-gives-thumbs-up-to-show-approva-png-image-14354517.png"
+          alt="Paul"
+          class="pp-paul-img"
+        />
+
+        <button class="pp-secondary-btn" id="restartBtn">Restart</button>
+      </div>
+    </section>
+  </main>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
